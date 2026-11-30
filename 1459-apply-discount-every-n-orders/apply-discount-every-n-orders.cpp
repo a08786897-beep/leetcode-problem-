@@ -7,6 +7,7 @@ public:
     Cashier(int n, int discount, vector<int>& products, vector<int>& prices) {
         this->n=n;
         this->discount=discount;
+
         for(int i=0;i<products.size();i++){
             int id=products[i];
             int price=prices[i];
@@ -28,6 +29,7 @@ public:
         if(customer_no==n){
             customer_no=0;
             bill=bill*((100-discount)/100.0);
+
         }
         return bill;
     }
