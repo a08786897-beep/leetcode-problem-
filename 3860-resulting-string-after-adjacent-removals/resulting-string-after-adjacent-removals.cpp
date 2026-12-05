@@ -1,22 +1,16 @@
 class Solution {
 public:
     string resultingString(string s) {
-        stack<char> st;
-        for(char ch:s){
-            if(!st.empty() && ((abs(st.top()-ch)==1) || (abs(st.top()-ch)==25))){
-                st.pop();
-            }else{
-                st.push(ch);
+        string st;
+        for(char &ch:s){
+            if(!st.empty()){
+                if((abs(st.back()-ch)==1)|| abs(st.back()-ch)==25){
+                    st.pop_back();
+                    continue;
+                }
             }
-            
+            st.push_back(ch);
         }
-        string ans="";
-        while(!st.empty()){
-            ans+=st.top();
-            st.pop();
-        }
-        reverse(ans.begin(),ans.end());
-
-        return ans;
+        return st;
     }
 };
