@@ -2,7 +2,6 @@ class Solution {
 public:
     int minimumBuckets(string hamsters) {
         int n=hamsters.size();
-
         int i=0;
         int count=0;
 
@@ -11,7 +10,7 @@ public:
                 if(i+1<n && hamsters[i+1]=='.'){
                     count++;
                     i+=3;
-                }else if(i-1>=0 &&hamsters[i-1]=='.'){
+                }else if(i-1>=0 && hamsters[i-1]=='.'){
                     count++;
                     i++;
                 }else{
@@ -23,4 +22,5 @@ public:
         }
         return count;
     }
+
 };
