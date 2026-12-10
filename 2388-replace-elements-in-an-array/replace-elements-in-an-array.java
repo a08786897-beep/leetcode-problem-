@@ -10,14 +10,12 @@ class Solution {
             int oldvalue=operation[0];
             int newvalue=operation[1];
 
-            int index=mp.get(oldvalue);
-
-            nums[index]=newvalue;
+            int indx=mp.get(oldvalue);
+            nums[indx]=newvalue;
 
             mp.remove(oldvalue);
-            mp.put(newvalue,index);
+            mp.put(newvalue,indx);
         }
-
         return nums;
     }
 }
