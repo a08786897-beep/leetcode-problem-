@@ -21,11 +21,12 @@ class Solution {
                            land[startRow][endCol + 1] == 1) {
                         endCol++;
                     }
-                    
+
                     while (endRow + 1 < m &&
                            land[endRow + 1][startCol] == 1) {
                         endRow++;
                     }
+
                     result.add(new int[]{
                         startRow, startCol, endRow, endCol
                     });
