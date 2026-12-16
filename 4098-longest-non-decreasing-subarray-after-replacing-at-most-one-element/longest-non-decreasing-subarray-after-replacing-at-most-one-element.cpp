@@ -2,7 +2,6 @@ class Solution {
 public:
     int longestSubarray(vector<int>& nums) {
         int n=nums.size();
-
         int prev=0;
         int res=1;
         int i=0;
@@ -30,6 +29,5 @@ public:
 
         }
         return res;
-
     }
 };
