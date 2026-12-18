@@ -1,7 +1,7 @@
 class Solution {
 public:
     long long minimumCost(vector<int>& nums, vector<int>& cost, int k) {
-        int n = nums.size();
+       int n = nums.size();
         vector<long long> prefix(n);
         vector<long long> prefixcount(n);
         prefix[0] = nums[0];
@@ -18,6 +18,6 @@ public:
                 dp[i] = min(dp[i], v);
             }
         }
-        return dp[n - 1];
+        return dp[n - 1]; 
     }
 };
