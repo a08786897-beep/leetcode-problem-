@@ -5,7 +5,7 @@ public:
         int i=0;
         for(string& word:words){
             for(char ch:word){
-                if(i<n&& ch==s[i]){
+                if(i<n && s[i]==ch){
                     i++;
                 }else{
                     return false;
