@@ -45,6 +45,6 @@ public:
             long long totalSum = (totalWays * arr[i]) % M;
             sum = (sum + totalSum) % M;
         }
-        return static_cast<int>(sum);
+        return (sum);
     }
 };
