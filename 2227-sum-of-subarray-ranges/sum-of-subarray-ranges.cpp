@@ -8,7 +8,7 @@ public:
             if(st.empty()) {
                 result[i] = -1;
             } else {
-                while(!st.empty() && arr[st.top()] > arr[i]) //strictly greater gets popped
+                while(!st.empty() && arr[st.top()] > arr[i]) 
                     st.pop();
 
                 result[i] = st.empty() ? -1 : st.top();
@@ -27,7 +27,7 @@ public:
             if(st.empty()) {
                 result[i] = n;
             } else {
-                while(!st.empty() && arr[st.top()] >= arr[i]) //non-strictly greater gets popped
+                while(!st.empty() && arr[st.top()] >= arr[i]) 
                     st.pop();
 
                 result[i] = st.empty() ? n : st.top();
@@ -46,7 +46,7 @@ public:
             if(st.empty()) {
                 result[i] = -1;
             } else {
-                while(!st.empty() && arr[st.top()] < arr[i]) //strictly smaller gets popped
+                while(!st.empty() && arr[st.top()] < arr[i]) 
                     st.pop();
 
                 result[i] = st.empty() ? -1 : st.top();
@@ -65,7 +65,7 @@ public:
             if(st.empty()) {
                 result[i] = n;
             } else {
-                while(!st.empty() && arr[st.top()] <= arr[i]) //non-strictly smaller gets popped
+                while(!st.empty() && arr[st.top()] <= arr[i]) 
                     st.pop();
 
                 result[i] = st.empty() ? n : st.top();
@@ -83,8 +83,8 @@ public:
         long long sum = 0;
 
         for(int i = 0; i<n; i++) {
-            long long left  = i - NSL[i];  //choices for left end
-            long long right = NSR[i] - i;  //choices for right end
+            long long left  = i - NSL[i];  
+            long long right = NSR[i] - i;  
 
             sum += 1LL * arr[i] * left * right;
         }
@@ -99,8 +99,8 @@ public:
         long long sum = 0;
 
         for(int i = 0; i<n; i++) {
-            long long left  = i - NGL[i];  //choices for left end
-            long long right = NGR[i] - i;  //choices for right end
+            long long left  = i - NGL[i];  
+            long long right = NGR[i] - i;  
 
             sum += 1LL * arr[i] * left * right;
         }
