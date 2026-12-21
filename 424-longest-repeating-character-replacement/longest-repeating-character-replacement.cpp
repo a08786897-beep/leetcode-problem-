@@ -11,12 +11,10 @@ public:
                 mp[s[l]-'A']--;
                 maxf=0;
                 l=l+1;
-            }
-            else{
+            }else{
                 maxlen=max(maxlen,r-l+1);
             }
             r++;
-
         }
         return maxlen;
     }
