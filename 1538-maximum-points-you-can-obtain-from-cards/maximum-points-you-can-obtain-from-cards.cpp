@@ -2,7 +2,8 @@ class Solution {
 public:
     int maxScore(vector<int>& cardPoints, int k) {
         int n=cardPoints.size();
-        int maxlen=0,ls=0,rs=0;
+        int ls=0,rs=0,maxlen=0;
+
         for(int i=0;i<k;i++){
             ls+=cardPoints[i];
         }
@@ -15,5 +16,6 @@ public:
             maxlen=max(maxlen,ls+rs);
         }
         return maxlen;
+
     }
 };
