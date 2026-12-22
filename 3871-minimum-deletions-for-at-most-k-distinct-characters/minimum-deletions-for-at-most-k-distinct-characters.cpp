@@ -1,14 +1,13 @@
 class Solution {
 public:
     int minDeletion(string s, int k) {
-        int n=s.size();
-        vector<int> feq(26,0);
+        vector<int> freq(26,0);
 
         for(char &ch:s){
-            feq[ch-'a']++;
+            freq[ch-'a']++;
         }
-        sort(feq.begin(),feq.end());
+        sort(freq.begin(),freq.end());
 
-        return accumulate(feq.begin(),feq.end()-k,0);
+        return accumulate(freq.begin(),freq.end()-k,0);
     }
 };
