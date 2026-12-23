@@ -6,12 +6,11 @@ public:
         long long res=0;
 
         for(int i=0;i<n;i++){
-            int index=s[i]-'a';
-
-            int left=i-last[index];
+            int ch=s[i]-'a';
+            int left=i-last[ch];
             int right=n-i;
             res+=1LL*left*right;
-            last[index]=i;
+            last[ch]=i;
         }
         return res;
     }
